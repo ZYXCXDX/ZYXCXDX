@@ -1,0 +1,87 @@
+<div align="center">
+
+<img src="https://readme-typing-svg.demolab.com?font=Amiri&weight=700&size=48&duration=3500&pause=1000&color=f8f8ff&center=true&vCenter=true&width=1200&height=100&lines=نعوذ+باللّه+من+الشيطان+الرجيم;بســــــــــــــــــم+اللّه+الرحــــمــــن+الرحــــيــــم;الحمد+للّه+مالك+الحياة+والممات+وعلى+نعمة+التنفس;اللهم+صل+على+سيدنا+محمد+وعلى+آله+وصحبه+أجمعين;لا+حول+ولا+قوة+إلا+بإذن+اللّه" width="100%" alt="Arabic Typing Animation" />
+
+<img src="https://capsule-render.vercel.app/api?type=waving&color=0:2c5364,50:203a43,100:0f2027&height=110&section=footer&text=“WELCOME%20TO%20MY%20EXPERIMENTAL%20WORKSPACE”&fontSize=25&fontColor=a1a9ac&animation=fadeIn&fontAlignY=90" width="100%" alt="welcome" />
+<img src="https://capsule-render.vercel.app/api?type=waving&color=0:0f2027,50:203a43,100:2c5364&height=200&section=header&text=ZYXCXDX&fontSize=60&fontColor=ffffff&animation=fadeIn&fontAlignY=30&desc=敁〄%20•%20XΞA%20•%20⎋ᝰ.&descAlignY=52" width="100%" alt="header" />
+
+<img src="https://readme-typing-svg.demolab.com?font=Fira+Code&size=30&duration=3000&pause=800&color=a1a9ac&center=true&vCenter=true&width=600&lines=𝕿𝖍𝖊𝖗𝖊'𝖘+𝖓𝖔𝖙𝖍𝖎𝖓𝖌+𝖘𝖕𝖊𝖈𝖎𝖆𝖑+𝖍𝖊𝖗𝖊;Nothing+Lasts+Forever;ϐᵤₜ+ε(´｡•᎑•`)っ₍^.+.^₎⟆;We+Can+Change+The+Future" alt="typing" />
+
+![Location](https://img.shields.io/badge/📍_My_home_is_my_heaven-333333?style=for-the-badge)
+![Views](https://komarev.com/ghpvc/?username=ZYXCXDX&style=for-the-badge&color=a1a9ac&label=VISITORS)
+
+</div>
+
+---
+
+## 👋 H!5 Ü, I'M `XΞA`Ø_<
+### •.• 𝕀𝕥'𝕤 𝕧𝕖𝕣𝕪 𝕘𝕠𝕠𝕕 𝕥𝕠 𝕓𝕖 𝕓𝕒𝕔𝕜 •.•
+
+Semua yang ada di sini cuma **hobi pengisi waktu luang**. Kadang jadi, kadang rusak, kadang ditinggal pergi tanpa tau kapan akan dilanjut kembali. ☕ 🚬
+
+> ***Hidup** di alam mimpi ini **hanya sekali**,*
+>> ***saat** kita tersadar ternyata kita sudah bangun dan pergi.*
+
+> *Maka terkadang yang paling menakutkan bukanlah **mati**,*
+> *melainkan pernah ada, tetapi hidup tiada berarti.*
+
+> ***Jejak** kenangan hanya singgah untuk sementara,*
+>> *dan memori itu pun perlahan akan memudar dimakan masa,*
+
+> *lalu bukti **keberadaan** kitapun akan menyusul untuk **ikut pergi** juga.*
+
+
+Jadi selagi masih bernapas, nikmati saja.  
+Coba hal-hal yang diminati, hargai setiap kesempatan.  
+Tak harus sesuatu yg besar dan jadi yang terbaik,  
+cukup **tulus** dan lakukanlah **sepenuh hati**.
+
+> *Siapa yang tahu, karya kecil yang tampak tak berarti hari ini,*
+> *suatu hari nanti menjadi pemicu kenangan tentang kita diputar kembali,*
+> *dan jejak keberadaan kita kan bangkit dan terukir abadi.* ✌️ 
+
+<details>
+<summary>(ᴬ/文) 𝚃𝚛𝚊𝚗𝚜𝚕𝚊𝚝𝚎 𝚝𝚘 𝙴𝚗𝚐𝚕𝚒𝚜𝚑</summary>
+<br>
+
+Everything here is just a **hobby to pass the time**. Sometimes things work out, sometimes they fall apart, and sometimes they're simply left unfinished, with no idea when they'll ever be picked up again. ☕ 🚬
+ 
+> ***Life** in this dream realm happens **only once**,*
+> > ***by the time** we realize it, we're already awake and gone.*
+
+> *So sometimes, the scariest thing isn't **death**,* *but having existed, yet lived a life without meaning.*
+
+> ***The footprints** of our memories linger only for a while,*
+> > *and those memories will slowly fade, worn away by time,*
+
+> *until even the proof of our **existence** follows and **fades away**.*
+
+
+So while you're still breathing, just enjoy life.
+Try the things you're drawn to, cherish every opportunity.
+It doesn't have to be anything grand or make you the best,
+just be **sincere** and do it **wholeheartedly**.
+ 
+> *Who knows? A small creation that seems insignificant today,* *might one day become the spark that brings memories of us back to life,* *and the traces of our existence may rise again, etched into eternity.* ✌️
+
+</details>
+
+---
+
+<div align="center">
+
+<img src="https://github-profile-summary-cards.vercel.app/api/cards/profile-details?username=ZYXCXDX&theme=tokyonight" width="100%" alt="profile details" />
+
+<img src="https://streak-stats.demolab.com?user=ZYXCXDX&theme=tokyonight&hide_border=true" alt="streak" />
+
+</div>
+
+---
+
+<div align="center">
+
+<img src="https://readme-typing-svg.demolab.com?font=Fira+Code&size=22&duration=3000&pause=800&color=808080&center=true&vCenter=true&width=600&lines=“Copyright+©+🫆+All+Rights+Reserved.”" alt="copyright" />
+
+<img src="https://capsule-render.vercel.app/api?type=waving&color=0:2c5364,50:203a43,100:0f2027&height=110&section=footer&text=ZYXCXDX&fontColor=808080" width="100%" alt="footer" />
+
+</div>

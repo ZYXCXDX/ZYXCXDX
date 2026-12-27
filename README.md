@@ -80,7 +80,7 @@ just be **sincere** and do it **wholeheartedly**.
 
 <div align="center">
 
-<img src="https://readme-typing-svg.demolab.com?font=Fira+Code&size=22&duration=3000&pause=800&color=808080&center=true&vCenter=true&width=600&lines=“Copyright+©+🫆+All+Rights+Reserved.”" alt="copyright" />
+<img src="https://readme-typing-svg.demolab.com?font=Fira+Code&size=22&duration=3000&pause=800&color=808080&center=true&vCenter=true&width=600&lines=“Copyright+©+🫆+All+Rights+Reserved.”&v=2" alt="copyright" />
 
 <img src="https://capsule-render.vercel.app/api?type=waving&color=0:2c5364,50:203a43,100:0f2027&height=110&section=footer&text=ZYXCXDX&fontColor=808080" width="100%" alt="footer" />
 

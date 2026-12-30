@@ -80,6 +80,19 @@ just be **sincere** and do it **wholeheartedly**.
 
 <div align="center">
 
+<h3>Support & Contact</h3>
+
+<p>
+  For support, inquiries, or other matters,<br>
+  feel free to reach out via email.
+</p>
+
+<a href="mailto:xiaox.support@gmail.com">
+  <img src="https://img.shields.io/badge/Email-Support-E5E5E5?style=for-the-badge&logo=gmail&logoColor=333333&labelColor=E5E5E5" alt="Email Support" />
+</a>
+
+<br><br>
+
 <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&size=22&duration=3000&pause=800&color=808080&center=true&vCenter=true&width=600&lines=%E2%80%9CCopyright+%C2%A9+%F0%9F%AB%86+All+Rights+Reserved.%E2%80%9D" alt="copyright" />
 
 <img src="https://capsule-render.vercel.app/api?type=waving&color=0:2c5364,50:203a43,100:0f2027&height=110&section=footer&text=ZYXCXDX&fontColor=808080" width="100%" alt="footer" />

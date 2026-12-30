@@ -80,7 +80,7 @@ just be **sincere** and do it **wholeheartedly**.
 
 <div align="center">
 
-<h3>Support & Contact</h3>
+<h3 id="support--contact">Support & Contact</h3>
 
 <p>
   For support, inquiries, or other matters,<br>
